@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to J@yJ's Fire Chicken - Street photography</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas Neue&family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+
+/* ✅ BACKGROUND FIRE THEME ✅ */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle, #ff4500 1.5px, transparent 1.5px),
+    radial-gradient(circle, #ff8c00 1.5px, transparent 1.5px),
+    radial-gradient(circle, #ffd700 1.5px, transparent 1.5px),
+    radial-gradient(circle, #dc143c 1.5px, transparent 1.5px);
+  background-size: 40px 40px, 55px 55px, 35px 35px, 50px 50px;
+  background-position: 0 0, 20px 20px, 10px 10px, 30px 30px;
+  animation: fireMove 7s linear infinite;
+  opacity: 0.8;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body {
+background-color:#0a0000;
+font-family: 'Poppins', sans-serif;
+text-align: center;
+margin: 0;
+position: relative;
+min-height: 100vh;
+box-shadow: inset 0 0 180px 70px rgba(255, 69, 0, 0.4), inset 0 0 280px 120px rgba(255, 140, 0, 0.2);
+animation: glowBg 3s infinite alternate ease-in-out;
+}
+
+h1 {
+font-family: 'Bebas Neue', cursive;
+font-size: 4.5em;
+color:#ff4500;
+margin-top: 20px;
+text-shadow: 0 0 15px #ff4500, 0 0 30px #ff8c00, 0 0 45px #ffd700;
+position: relative;
+z-index: 1;
+letter-spacing: 3px;
+animation: textFire 2s infinite alternate ease-in-out;
+}
+
+nav {
+position: relative;
+z-index: 1;
+margin: 20px 0;
+}
+
+nav a {
+text-decoration: none;
+color: #0a0000;
+font-weight: bold;
+font-size: 18px;
+margin: 10px;
+padding: 10px 20px;
+border-radius: 30px;
+background-color: #ff4500 !important;
+border: 2px solid #ff8c00;
+transition: 0.3s;
+box-shadow: 0 0 15px #ff4500;
+}
+
+nav a:hover {
+background-color:#ff8c00 !important;
+color:#ffffff;
+box-shadow: 0 0 20px #ff4500, 0 0 35px #ffd700;
+transform: scale(1.1);
+}
+
+hr {
+border: 1px solid #ff4500;
+box-shadow: 0 0 15px #ff4500, 0 0 25px #ff8c00;
+margin: 20px auto;
+max-width: 85%;
+position: relative;
+z-index: 1;
+}
+
+/* ✅ LAYOUT PICTURES ✅ */
+.pic-container {
+width: 90%;
+max-width: 1000px;
+margin: 30px auto;
+position: relative;
+z-index: 1;
+}
+
+/* MALAKING PICTURE SA TAAS */
+.big-pic {
+background-color:#1a0505 !important;
+border: 3px solid;
+border-radius:25px;
+padding:20px;
+animation: boxGlow 1.5s infinite alternate ease-in-out;
+margin-bottom: 30px;
+}
+
+.big-pic img {
+width: 100%;
+height: 450px;
+object-fit: cover;
+border-radius: 15px;
+border: 3px solid #ff4500;
+box-shadow: 0 0 20px rgba(255, 69, 0, 0.6);
+}
+
+/* MALIIT NA PICTURE SA BABA */
+.small-pic {
+background-color:#1a0505 !important;
+border: 3px solid;
+border-radius:25px;
+padding:15px;
+animation: boxGlow 1.5s infinite alternate ease-in-out;
+width: 70%;
+margin: 0 auto 40px auto;
+}
+
+.small-pic img {
+width: 100%;
+height: 700px;
+object-fit: cover;
+border-radius: 15px;
+border: 3px solid #ff4500;
+box-shadow: 0 0 20px rgba(255, 69, 0, 0.6);
+}
+
+/* ✅ Q&A BOX ✅ */
+.qa-box {
+background-color:#1a0505 !important;
+border: 3px solid;
+border-radius:25px;
+width: 90%;
+max-width: 900px;
+padding:30px;
+margin: 0 auto 60px auto;
+animation: boxGlow 1.5s infinite alternate ease-in-out;
+color: #ffffff;
+position: relative;
+z-index: 1;
+text-align: left;
+}
+
+.qa-box h2 {
+color: #ff8c00;
+font-size: 2.5rem;
+margin-bottom: 25px;
+text-shadow: 0 0 15px #ff4500;
+font-family: 'Bebas Neue', cursive;
+letter-spacing: 2px;
+text-align: center;
+}
+
+.qa-item {
+margin-bottom: 18px;
+font-size: 18px;
+line-height: 1.7;
+}
+
+.qa-question {
+color: #ffd700;
+font-weight: bold;
+text-shadow: 0 0 5px #ff4500;
+}
+
+.qa-answer {
+color: #ffe4e4;
+text-shadow: 0 0 3px #ff4500;
+margin-left: 10px;
+}
+
+/* ✅ ANIMATION ✅ */
+@keyframes fireMove {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(40px, 40px); }
+}
+@keyframes glowBg {
+  from { box-shadow: inset 0 0 80px 30px rgba(255, 69, 0, 0.3); }
+  to { box-shadow: inset 0 0 130px 60px rgba(255, 140, 0, 0.5); }
+}
+@keyframes textFire {
+  from { text-shadow: 0 0 15px #ff4500, 0 0 30px #ff8c00; }
+  to { text-shadow: 0 0 25px #ff4500, 0 0 50px #ff8c00, 0 0 75px #ffd700; }
+}
+@keyframes boxGlow {
+  0% { box-shadow: 0 0 30px #ff4500; border-color: #ff4500;}
+  50% { box-shadow: 0 0 40px #ff8c00; border-color: #ff8c00;}
+  100% { box-shadow: 0 0 30px #ffd700; border-color: #ffd700;}
+}
+
+</style>
+</head>
+<body>
+
+<h1>🔥 Street photography 🔥</h1>
+
+<nav>
+<a href="index.html">Home</a> 
+<a href="about.html">About Me</a>
+<a href="contact.html">Contact Info</a>  
+<a href="goals.html">My Goals</a>
+<a href="env.html">My Environment</a>
+<a href="future.html">My Future Me</a> 
+<a href="photog.html">Photography </a> 
+<a href="logo.html">My Logo</a>   
+<a href="ty.html">Thank you</a>
+</nav>
+
+<hr>
+
+<div class="pic-container">
+
+  <!-- MALAKING PICTURE SA TAAS -->
+  <div class="big-pic">
+    <img src="street.jpg"" alt="My Environment">
+  </div>
+
+  <!-- MALIIT NA PICTURE SA BABA -->
+  <div class="small-pic">
+    <img src="street2.jpg"" alt="My Place">
+	 <img src="stret3.jpg"" alt="My Place">
+  </div>
+
+</div>
+
+<!-- Q&A BOX SA PINAKA BABA -->
+<div class="qa-box">
+  <h2> QUESTION AND ANSWER </h2>
+
+  <div class="qa-item">
+    <div class="qa-question">1. 1. What story does your photo tell?</div>
+    <div class="qa-answer">Answer: This photo tells the story of daily life and the beauty of simple moments happening around the streets. It shows how people live and move in their everyday environment..</div>
+  </div>
+
+  <div class="qa-item">
+    <div class="qa-question">2.Why did you chose this subject?</div>
+    <div class="qa-answer">I chose this subject because I want to capture real and unposed moments. Street scenes are full of life and stories that are interesting to share with others..</div>
+  </div>
+
+  <div class="qa-item">
+    <div class="qa-question">3.What elements such as lighting, composition, timing, & emotions make your photo effective?</div>
+    <div class="qa-answer">The natural lighting makes the view clear and bright, while the composition arranges everything nicely. Good timing helped me catch the perfect moment, and the emotions make the photo feel alive and relatable.</div>
+  </div>
+
+  <div class="qa-item">
+    <div class="qa-question">4. What challenges did you encounter while taking the photo?</div>
+    <div class="qa-answer">Some challenges were moving objects and changing light that made it hard to get a clear shot. I also had to find the right angle and wait for the perfect moment to capture the best view.</div>
+  </div>
+
+  <div class="qa-item">
+    <div class="qa-question">5. How can you improve your shot next time?</div>
+    <div class="qa-answer">Next time I will practice more on adjusting camera settings properly. I will also plan my angles better and be more patient to get clearer and more beautiful shots..</div>
+  </div>
+
+</div>
+
+</body>
+</html>
